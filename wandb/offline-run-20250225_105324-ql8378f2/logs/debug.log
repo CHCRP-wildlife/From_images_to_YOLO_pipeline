@@ -1,0 +1,277 @@
+2025-02-25 10:53:24,949 INFO    MainThread:14652 [wandb_setup.py:_flush():67] Current SDK version is 0.19.7
+2025-02-25 10:53:24,949 INFO    MainThread:14652 [wandb_setup.py:_flush():67] Configure stats pid to 14652
+2025-02-25 10:53:24,949 INFO    MainThread:14652 [wandb_setup.py:_flush():67] Loading settings from C:\Users\david\.config\wandb\settings
+2025-02-25 10:53:24,953 INFO    MainThread:14652 [wandb_setup.py:_flush():67] Loading settings from C:\Users\david\Documents\GitHub\Yolo_workflow\wandb\settings
+2025-02-25 10:53:24,953 INFO    MainThread:14652 [wandb_setup.py:_flush():67] Loading settings from environment variables
+2025-02-25 10:53:24,953 ERROR   MainThread:14652 [wandb_setup.py:_flush():69] error in wandb.init()
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_init.py", line 1485, in init
+    wandb._sentry.reraise(e)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\analytics\sentry.py", line 156, in reraise
+    raise exc.with_traceback(sys.exc_info()[2])
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_init.py", line 1433, in init
+    wi.maybe_login(init_settings)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_init.py", line 175, in maybe_login
+    wandb_login._login(
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_login.py", line 273, in _login
+    wlogin = _WandbLogin(
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_login.py", line 115, in __init__
+    self._wandb_setup = wandb.setup()
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_setup.py", line 382, in setup
+    return _setup(settings=settings)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_setup.py", line 321, in _setup
+    _singleton.ensure_service()
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_setup.py", line 264, in ensure_service
+    self._connection = service_connection.connect_to_service(self._settings)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\lib\service_connection.py", line 40, in connect_to_service
+    return _start_and_connect_service(settings)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\lib\service_connection.py", line 75, in _start_and_connect_service
+    proc.start()
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\service\service.py", line 232, in start
+    self._launch_server()
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\service\service.py", line 220, in _launch_server
+    _sentry.reraise(e)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\analytics\sentry.py", line 156, in reraise
+    raise exc.with_traceback(sys.exc_info()[2])
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\service\service.py", line 214, in _launch_server
+    internal_proc = subprocess.Popen(
+  File "C:\Users\david\AppData\Local\R\win-library\4.4\reticulate\python\rpytools\subprocess.py", line 15, in __init__
+    return og_Popen__init__(self, *args, **kwargs)
+  File "C:\Users\david\AppData\Local\R-RETI~1\R-RETI~1\pyenv\PYENV-~1\versions\39D815~1.12\lib\subprocess.py", line 829, in __init__
+    errread, errwrite) = self._get_handles(stdin, stdout, stderr)
+  File "C:\Users\david\AppData\Local\R-RETI~1\R-RETI~1\pyenv\PYENV-~1\versions\39D815~1.12\lib\subprocess.py", line 1270, in _get_handles
+    c2pwrite = _winapi.GetStdHandle(_winapi.STD_OUTPUT_HANDLE)
+OSError: [WinError 6] Descripteur non valide
+2025-02-25 10:53:24,954 ERROR   MainThread:14652 [wandb_setup.py:_flush():69] error in wandb.init()
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_init.py", line 1485, in init
+    wandb._sentry.reraise(e)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\analytics\sentry.py", line 156, in reraise
+    raise exc.with_traceback(sys.exc_info()[2])
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_init.py", line 1433, in init
+    wi.maybe_login(init_settings)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_init.py", line 175, in maybe_login
+    wandb_login._login(
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_login.py", line 273, in _login
+    wlogin = _WandbLogin(
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_login.py", line 115, in __init__
+    self._wandb_setup = wandb.setup()
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_setup.py", line 382, in setup
+    return _setup(settings=settings)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_setup.py", line 321, in _setup
+    _singleton.ensure_service()
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_setup.py", line 264, in ensure_service
+    self._connection = service_connection.connect_to_service(self._settings)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\lib\service_connection.py", line 40, in connect_to_service
+    return _start_and_connect_service(settings)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\lib\service_connection.py", line 75, in _start_and_connect_service
+    proc.start()
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\service\service.py", line 232, in start
+    self._launch_server()
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\service\service.py", line 220, in _launch_server
+    _sentry.reraise(e)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\analytics\sentry.py", line 156, in reraise
+    raise exc.with_traceback(sys.exc_info()[2])
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\service\service.py", line 214, in _launch_server
+    internal_proc = subprocess.Popen(
+  File "C:\Users\david\AppData\Local\R\win-library\4.4\reticulate\python\rpytools\subprocess.py", line 15, in __init__
+    return og_Popen__init__(self, *args, **kwargs)
+  File "C:\Users\david\AppData\Local\R-RETI~1\R-RETI~1\pyenv\PYENV-~1\versions\39D815~1.12\lib\subprocess.py", line 829, in __init__
+    errread, errwrite) = self._get_handles(stdin, stdout, stderr)
+  File "C:\Users\david\AppData\Local\R-RETI~1\R-RETI~1\pyenv\PYENV-~1\versions\39D815~1.12\lib\subprocess.py", line 1270, in _get_handles
+    c2pwrite = _winapi.GetStdHandle(_winapi.STD_OUTPUT_HANDLE)
+OSError: [WinError 6] Descripteur non valide
+2025-02-25 10:53:24,954 ERROR   MainThread:14652 [wandb_setup.py:_flush():69] error in wandb.init()
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_init.py", line 1485, in init
+    wandb._sentry.reraise(e)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\analytics\sentry.py", line 156, in reraise
+    raise exc.with_traceback(sys.exc_info()[2])
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_init.py", line 1433, in init
+    wi.maybe_login(init_settings)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_init.py", line 175, in maybe_login
+    wandb_login._login(
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_login.py", line 273, in _login
+    wlogin = _WandbLogin(
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_login.py", line 115, in __init__
+    self._wandb_setup = wandb.setup()
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_setup.py", line 382, in setup
+    return _setup(settings=settings)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_setup.py", line 321, in _setup
+    _singleton.ensure_service()
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_setup.py", line 264, in ensure_service
+    self._connection = service_connection.connect_to_service(self._settings)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\lib\service_connection.py", line 40, in connect_to_service
+    return _start_and_connect_service(settings)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\lib\service_connection.py", line 75, in _start_and_connect_service
+    proc.start()
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\service\service.py", line 232, in start
+    self._launch_server()
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\service\service.py", line 220, in _launch_server
+    _sentry.reraise(e)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\analytics\sentry.py", line 156, in reraise
+    raise exc.with_traceback(sys.exc_info()[2])
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\service\service.py", line 214, in _launch_server
+    internal_proc = subprocess.Popen(
+  File "C:\Users\david\AppData\Local\R\win-library\4.4\reticulate\python\rpytools\subprocess.py", line 15, in __init__
+    return og_Popen__init__(self, *args, **kwargs)
+  File "C:\Users\david\AppData\Local\R-RETI~1\R-RETI~1\pyenv\PYENV-~1\versions\39D815~1.12\lib\subprocess.py", line 829, in __init__
+    errread, errwrite) = self._get_handles(stdin, stdout, stderr)
+  File "C:\Users\david\AppData\Local\R-RETI~1\R-RETI~1\pyenv\PYENV-~1\versions\39D815~1.12\lib\subprocess.py", line 1270, in _get_handles
+    c2pwrite = _winapi.GetStdHandle(_winapi.STD_OUTPUT_HANDLE)
+OSError: [WinError 6] Descripteur non valide
+2025-02-25 10:53:24,954 ERROR   MainThread:14652 [wandb_setup.py:_flush():69] error in wandb.init()
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_init.py", line 1485, in init
+    wandb._sentry.reraise(e)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\analytics\sentry.py", line 156, in reraise
+    raise exc.with_traceback(sys.exc_info()[2])
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_init.py", line 1433, in init
+    wi.maybe_login(init_settings)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_init.py", line 175, in maybe_login
+    wandb_login._login(
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_login.py", line 273, in _login
+    wlogin = _WandbLogin(
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_login.py", line 115, in __init__
+    self._wandb_setup = wandb.setup()
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_setup.py", line 382, in setup
+    return _setup(settings=settings)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_setup.py", line 321, in _setup
+    _singleton.ensure_service()
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_setup.py", line 264, in ensure_service
+    self._connection = service_connection.connect_to_service(self._settings)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\lib\service_connection.py", line 40, in connect_to_service
+    return _start_and_connect_service(settings)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\lib\service_connection.py", line 75, in _start_and_connect_service
+    proc.start()
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\service\service.py", line 232, in start
+    self._launch_server()
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\service\service.py", line 220, in _launch_server
+    _sentry.reraise(e)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\analytics\sentry.py", line 156, in reraise
+    raise exc.with_traceback(sys.exc_info()[2])
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\service\service.py", line 214, in _launch_server
+    internal_proc = subprocess.Popen(
+  File "C:\Users\david\AppData\Local\R\win-library\4.4\reticulate\python\rpytools\subprocess.py", line 15, in __init__
+    return og_Popen__init__(self, *args, **kwargs)
+  File "C:\Users\david\AppData\Local\R-RETI~1\R-RETI~1\pyenv\PYENV-~1\versions\39D815~1.12\lib\subprocess.py", line 829, in __init__
+    errread, errwrite) = self._get_handles(stdin, stdout, stderr)
+  File "C:\Users\david\AppData\Local\R-RETI~1\R-RETI~1\pyenv\PYENV-~1\versions\39D815~1.12\lib\subprocess.py", line 1270, in _get_handles
+    c2pwrite = _winapi.GetStdHandle(_winapi.STD_OUTPUT_HANDLE)
+OSError: [WinError 6] Descripteur non valide
+2025-02-25 10:53:24,957 ERROR   MainThread:14652 [wandb_setup.py:_flush():69] error in wandb.init()
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_init.py", line 1485, in init
+    wandb._sentry.reraise(e)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\analytics\sentry.py", line 156, in reraise
+    raise exc.with_traceback(sys.exc_info()[2])
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_init.py", line 1433, in init
+    wi.maybe_login(init_settings)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_init.py", line 175, in maybe_login
+    wandb_login._login(
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_login.py", line 273, in _login
+    wlogin = _WandbLogin(
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_login.py", line 115, in __init__
+    self._wandb_setup = wandb.setup()
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_setup.py", line 382, in setup
+    return _setup(settings=settings)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_setup.py", line 321, in _setup
+    _singleton.ensure_service()
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_setup.py", line 264, in ensure_service
+    self._connection = service_connection.connect_to_service(self._settings)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\lib\service_connection.py", line 40, in connect_to_service
+    return _start_and_connect_service(settings)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\lib\service_connection.py", line 75, in _start_and_connect_service
+    proc.start()
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\service\service.py", line 232, in start
+    self._launch_server()
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\service\service.py", line 220, in _launch_server
+    _sentry.reraise(e)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\analytics\sentry.py", line 156, in reraise
+    raise exc.with_traceback(sys.exc_info()[2])
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\service\service.py", line 214, in _launch_server
+    internal_proc = subprocess.Popen(
+  File "C:\Users\david\AppData\Local\R\win-library\4.4\reticulate\python\rpytools\subprocess.py", line 15, in __init__
+    return og_Popen__init__(self, *args, **kwargs)
+  File "C:\Users\david\AppData\Local\R-RETI~1\R-RETI~1\pyenv\PYENV-~1\versions\39D815~1.12\lib\subprocess.py", line 829, in __init__
+    errread, errwrite) = self._get_handles(stdin, stdout, stderr)
+  File "C:\Users\david\AppData\Local\R-RETI~1\R-RETI~1\pyenv\PYENV-~1\versions\39D815~1.12\lib\subprocess.py", line 1270, in _get_handles
+    c2pwrite = _winapi.GetStdHandle(_winapi.STD_OUTPUT_HANDLE)
+OSError: [WinError 6] Descripteur non valide
+2025-02-25 10:53:24,957 ERROR   MainThread:14652 [wandb_setup.py:_flush():69] error in wandb.init()
+Traceback (most recent call last):
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_init.py", line 1485, in init
+    wandb._sentry.reraise(e)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\analytics\sentry.py", line 156, in reraise
+    raise exc.with_traceback(sys.exc_info()[2])
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_init.py", line 1433, in init
+    wi.maybe_login(init_settings)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_init.py", line 175, in maybe_login
+    wandb_login._login(
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_login.py", line 273, in _login
+    wlogin = _WandbLogin(
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_login.py", line 115, in __init__
+    self._wandb_setup = wandb.setup()
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_setup.py", line 382, in setup
+    return _setup(settings=settings)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_setup.py", line 321, in _setup
+    _singleton.ensure_service()
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_setup.py", line 264, in ensure_service
+    self._connection = service_connection.connect_to_service(self._settings)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\lib\service_connection.py", line 40, in connect_to_service
+    return _start_and_connect_service(settings)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\lib\service_connection.py", line 75, in _start_and_connect_service
+    proc.start()
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\service\service.py", line 232, in start
+    self._launch_server()
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\service\service.py", line 220, in _launch_server
+    _sentry.reraise(e)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\analytics\sentry.py", line 156, in reraise
+    raise exc.with_traceback(sys.exc_info()[2])
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\service\service.py", line 214, in _launch_server
+    internal_proc = subprocess.Popen(
+  File "C:\Users\david\AppData\Local\R\win-library\4.4\reticulate\python\rpytools\subprocess.py", line 15, in __init__
+    return og_Popen__init__(self, *args, **kwargs)
+  File "C:\Users\david\AppData\Local\R-RETI~1\R-RETI~1\pyenv\PYENV-~1\versions\39D815~1.12\lib\subprocess.py", line 829, in __init__
+    errread, errwrite) = self._get_handles(stdin, stdout, stderr)
+  File "C:\Users\david\AppData\Local\R-RETI~1\R-RETI~1\pyenv\PYENV-~1\versions\39D815~1.12\lib\subprocess.py", line 1270, in _get_handles
+    c2pwrite = _winapi.GetStdHandle(_winapi.STD_OUTPUT_HANDLE)
+OSError: [WinError 6] Descripteur non valide
+2025-02-25 10:53:24,957 INFO    MainThread:14652 [wandb_init.py:setup_run_log_directory():647] Logging user logs to C:\Users\david\Documents\GitHub\Yolo_workflow\wandb\offline-run-20250225_105324-ql8378f2\logs\debug.log
+2025-02-25 10:53:24,957 INFO    MainThread:14652 [wandb_init.py:setup_run_log_directory():648] Logging internal logs to C:\Users\david\Documents\GitHub\Yolo_workflow\wandb\offline-run-20250225_105324-ql8378f2\logs\debug-internal.log
+2025-02-25 10:53:24,957 INFO    MainThread:14652 [wandb_init.py:init():761] calling init triggers
+2025-02-25 10:53:24,957 INFO    MainThread:14652 [wandb_init.py:init():766] wandb.init called with sweep_config: {}
+config: {'learning_rate': 0.02, 'architecture': 'CNN', 'dataset': 'CIFAR-100', 'epochs': 10, '_wandb': {}}
+2025-02-25 10:53:24,957 INFO    MainThread:14652 [wandb_init.py:init():784] starting backend
+2025-02-25 10:53:24,965 ERROR   MainThread:14652 [wandb_init.py:init():1481] error in wandb.init()
+Traceback (most recent call last):
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_init.py", line 1471, in init
+    return wi.init(run_settings, run_config)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_init.py", line 787, in init
+    service = self._wl.ensure_service()
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\wandb_setup.py", line 264, in ensure_service
+    self._connection = service_connection.connect_to_service(self._settings)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\lib\service_connection.py", line 40, in connect_to_service
+    return _start_and_connect_service(settings)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\lib\service_connection.py", line 75, in _start_and_connect_service
+    proc.start()
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\service\service.py", line 232, in start
+    self._launch_server()
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\service\service.py", line 220, in _launch_server
+    _sentry.reraise(e)
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\analytics\sentry.py", line 156, in reraise
+    raise exc.with_traceback(sys.exc_info()[2])
+  File "C:\Users\david\venvs\YOLOV1~1\lib\site-packages\wandb\sdk\service\service.py", line 214, in _launch_server
+    internal_proc = subprocess.Popen(
+  File "C:\Users\david\AppData\Local\R\win-library\4.4\reticulate\python\rpytools\subprocess.py", line 15, in __init__
+    return og_Popen__init__(self, *args, **kwargs)
+  File "C:\Users\david\AppData\Local\R-RETI~1\R-RETI~1\pyenv\PYENV-~1\versions\39D815~1.12\lib\subprocess.py", line 829, in __init__
+    errread, errwrite) = self._get_handles(stdin, stdout, stderr)
+  File "C:\Users\david\AppData\Local\R-RETI~1\R-RETI~1\pyenv\PYENV-~1\versions\39D815~1.12\lib\subprocess.py", line 1270, in _get_handles
+    c2pwrite = _winapi.GetStdHandle(_winapi.STD_OUTPUT_HANDLE)
+OSError: [WinError 6] Descripteur non valide

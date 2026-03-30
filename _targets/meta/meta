@@ -1,0 +1,113 @@
+name|type|data|command|depend|seed|path|time|size|bytes|format|repository|iteration|parent|children|seconds|warnings|error
+spec_vec|object|845cf443b2c6c7b0|||||||||||||||
+ann_file|object|a062c07d6dfa7685|||||||||||||||
+Stage_2_Data_preparation|stem|3e6d6a4dda60d6db|ba4f2572700ac983|2c530c1562a7fbd1|1791149714||t20119.7604615931s|s44b|44|rds|local|vector|||1.49||
+Annotations|stem|235fdc0a32af9b93|b67526f2c6f45fcf|c6d2405fa78c56ed|371139131|C:/Users/david/Documents/GitHub/Doctorat/Boitier-Camera/Etiquetage_manuel/ImageData_David.csv|t20101.7077782189s|s26525b|26525|file|local|vector|||1.28|le package rstudioapi a été compilé avec la version R 4.4.2. le package dplyr a été compilé avec la version R 4.4.2. le package jsonlite a été compilé avec la version R 4.4.2. le package tidyr a été compilé avec la version R 4.4.2. le package magick a été compilé avec la version R 4.4.2. le package doParallel a été compilé avec la version R 4.4.2. le package ggimage a été compilé avec la version R 4.4.2. le package ggplot2 a été compilé avec la version R 4.4.2|
+Flip_and_filter_augmentation|stem||cec130ecf483ab5f|21854e48894ac9a7|1943442203||t20131.8964995555s||0|rds|local|vector|||0.03||target Flip_and_filter_augmentation attempted to run targetstar_read to during a pipeline, which is unsupported except when format is file and repository is local, or if you are reading from a data store that does not belong to the current pipeline. This is because functions like tar_read attempt to access or modify the local data store, which may not exist or be properly synced in certain situations. Also, please be aware that some functions like tar_make and tar_destroy should never run inside a target. Please find a different workaround for your use case.
+species_com_names|object|371e6826dd2dd283|||||||||||||||
+img_p_spec|object|eced30da0c13a5bf|||||||||||||||
+species_names|object|845cf443b2c6c7b0|||||||||||||||
+Perform_seg_augmentation|stem|7f771f971e9050d3|dcd53f4ff0c6691f|ebe342e16c84f935|311352242|Dependency/Seg_aug.txt|t20138.8435631278s|s58b|58|file|local|vector|||21.83|C\Users\david\Documents\Training_val_images\images\train existe déjà. C\Users\david\Documents\Training_val_images\labels\train existe déjà|
+Ask_User_Question|stem|08d5f59e833de599|66e8557af064632f|a174442109176d58|-2105823414||t0s|s0b|0|file|local|vector|||0.02||
+SAM_setup|stem|a28bef643b3a18b3|b1e1dc250c7dd0a4|2c530c1562a7fbd1|2133295978|Dependency/SAM_setup_done.txt|t20250.7997482796s|s25b|25|file|local|vector|||17.11||
+Setup_2|stem|bf5d462797dd217a|061adff4a00d4d84|7121d01a225a36c3|-703754495|Dependency/MD_inst.txt|t20372.5875627698s|s52b|52|file|local|vector|||0.87||
+Setup_3|stem|6f7444a90b262c13|b50ec18ebeba3787|c950843357cce781|-953188705|Dependency/YOLOv11_inst.txt|t20371.7947792965s|s35b|35|file|local|vector|||0.18||
+df|object|4ce97f04c2ab793a|||||||||||||||
+sunset|object|0c428fddb353aca3
+annotation_json|object|fc108da2eafbd457
+split_col|object|398e04afc05113c0
+sunrise|object|48e65a7122da205a
+Set_sites_aside|stem|4798facb7be4fa35|d43e4ac599d6bb9c|cc6be9a45edecdb8|2106401776|Dependency/Test_site.txt|t20438.7968512303s|s53b|53|file|local|vector|||47.53||
+Annotation|stem|74f721353dac9f3f|b67526f2c6f45fcf|16c2f8f61a9a5edf|459049285|C:/Users/david/Documents/Minimal_set/class_map.csv|t20529.827857067s|s6264b|6264|file|local|vector|||1.38|le package 'rstudioapi' a été compilé avec la version R 4.4.2. le package 'dplyr' a été compilé avec la version R 4.4.2. le package 'stringr' a été compilé avec la version R 4.4.3. le package 'jsonlite' a été compilé avec la version R 4.4.3. le package 'tidyr' a été compilé avec la version R 4.4.2. le package 'magick' a été compilé avec la version R 4.4.2. le package 'doParallel' a été compilé avec la version R 4.4.2. le package 'ggimage' a été compilé avec la version R 4.4.2. le package 'ggplot2' a été compilé avec la version R 4.4.2. le package 'data.table' a été compilé avec la version R 4.4.3|
+Filter_out_small|stem|fd7157cdbc2ba9cd|39fd9997dda57f4b|fe01ff38b2da245a|-1413305224|Dependency/Filtered_small_pol.txt|t20437.8225320125s||57|file|local|vector|||6.08||l'argument 'class_com_names' est manquant, avec aucune valeur par défaut
+py_venv_path|object|268822dc7b28eca7
+calculate_yolo_coordinates|function|293e63b6c53768bb
+metadata_detail|function|9ab2748378903cf4
+imgsz|object|6eb385e98fc4bce7
+class_com_names|object|739a2cc26ded18a6
+split_vec|object|cfcf8a602c5d21d0
+prop_filt|object|c15e3925a4a4eef3
+sample_multiclass|function|e267b579d4782eac
+class_key_path|object|8b55013c83cb46fe
+epochs|object|1383ef88fd9bbb0e
+python_reticulate_env|object|135809b623a62140
+det_env|object|4c8f35c4f651456e
+min_prop_filt|object|a10b0861f057ffab
+model|object|0ab5a23d57c04090
+SAM_env|object|d9c0bb39366deb6b
+move_random_images_and_text|function|88ba2319a9ae7278
+prop_seg|object|9f0cda529028d8d9
+img_p_class|object|d516855f98da7f3d
+username|object|34e6ed8927bbd04f
+train_pic_path|object|3ae0d58b0083bab9
+get_image_number|function|589649b92a38dc8e
+md_path|object|3cb51818b5aa6baf
+annotation|object|ea93bfc4000f4b35
+workers|object|a10b0861f057ffab
+get_ids|function|41cf9c80b9800fe4
+polygon_in_buffer|function|4d582a73f7f6afcb
+class_names|object|739a2cc26ded18a6
+img_train|object|6347f0df4a6e5234
+md_conf|object|9e6b923a6d101ca9
+find_txt_from_img|function|457107181faff536
+img_background|object|7ed9ef51b4ebab01
+find_img_from_txt|function|288e64d4ccd84a0c
+path_func|object|2474027cbbdfed8b
+MD_dir|object|9bf0a098c7b14846
+process_detect_folder|function|3f945fb5fa6d9fd7
+get_class_multi|function|343d56b1a8489a6e
+revised_img_path|object|2c530c1562a7fbd1
+get_class_table_metadata|function|c3c090a63b790589
+run_dir|object|63336a6a2045d5b3
+min_prop_seg|object|a10b0861f057ffab
+min_prop_flip|object|a10b0861f057ffab
+prop_blur|object|a0f70b97cb958d4f
+pic_path|object|530c14764f770981
+train_env_path|object|ab2a5c859e4384d3
+seg_env|object|281c00a80119583c
+python_path|object|308978a0a4b81d4d
+batch|object|e1cbec408ba7f66b
+prop_flip|object|4c24ace52f56fa79
+train_env|object|779542c9854e2ad9
+create_text_file|function|6b7a4e3e78e85250
+label_env_path|object|042465cc2e9c58fe
+min_prop_blur|object|a10b0861f057ffab
+extract_datetime_parallel|function|bafbd7f4a07c987f
+empty_img_path|object|a9976ff5df56cc7d
+metadata_csv|object|8b5760304c899838
+get_class|function|cf88ca216306dc4b
+SAM_model_path|object|5cb04fa0e5d88281
+megadet_env|object|01e18344659a0d2d
+pred_path|object|48d6d5dd2ef82f43
+raw_pic_path|object|530c14764f770981
+perform_augmentation|function|0b7b125616c560c2
+get_class_table_recalc|function|ca18813538b49cd3
+find_aug_file|function|8fc16082fdbd1fa0
+process_file_seg|function|421d8ed6b8c9f5e9
+copy_and_rename_images_no_split|function|10d4437f446704a0
+copy_and_rename_images|function|1dd4ad704e6935f5
+reclass_from_filename|function|198b7e286ea0d97e
+get_class_number|function|b1c7f4190e315e57
+find_segmentation_file|function|e52029db926d63cc
+Dependency_folder|stem|f50cbe5811dde2bd|8b89ca90cf21171c|2c530c1562a7fbd1|1377251338|Dependency/dependency.txt|t20542.8769948154s|s24b|24|file|local|vector|||1.2|le package 'rstudioapi' a été compilé avec la version R 4.4.2. le package 'dplyr' a été compilé avec la version R 4.4.2. le package 'stringr' a été compilé avec la version R 4.4.3. le package 'jsonlite' a été compilé avec la version R 4.4.3. le package 'tidyr' a été compilé avec la version R 4.4.2. le package 'magick' a été compilé avec la version R 4.4.2. le package 'doParallel' a été compilé avec la version R 4.4.2. le package 'ggimage' a été compilé avec la version R 4.4.2. le package 'ggplot2' a été compilé avec la version R 4.4.2. le package 'data.table' a été compilé avec la version R 4.4.3|
+Setup_1|stem|96d8a1e04ca128c7|39ebb2ffdd97dfaa|bce718cceb60d7e6|651565317|Dependency/Python_inst.txt|t20542.8773087946s|s49b|49|file|local|vector|||27.09||
+Stage_2_Data_Preparation|stem|8b05f42dcf694468|d5cb5e59cd2003d5|6774bbe4d9bd256d|17690595|Dependency/data_prepared.txt|t20542.8773201189s|s16b|16|file|local|vector|||0.8||
+Stage_3_Image_Tagging|stem|b9bb2fea93afb8bb|f67968bbd724c7dd|910a58dab459bb16|2041912120|Dependency/megadet.txt|t20542.8779502188s|s15b|15|file|local|vector|||54.41||
+Stage_4_Label_generation|stem|e2982c888e99e1f7|2d2920acb7181086|92dd9cfb39579480|-1226565359|Dependency/labels_generated.txt|t20542.8780316856s|s9b|9|file|local|vector|||7.01||
+Crop_animals|stem|df73c2da1b29f06b|db03996449b7bb64|bf60c580b63ad4bf|897199393|Dependency/SAM2_crop_done.txt|t20542.8783297158s|s51b|51|file|local|vector|||25.72|'C:\Users\david\Documents\Train_minimal\SAM_model' existe déjà|
+Manual_integration|stem|6ed9e6b55609c6a5|3a475fca3a1ab35f|03ff320ba62de4b8|-1736642193|Dependency/Manual_integration.txt|t20542.8783305333s|s35b|35|file|local|vector|||0.04||
+Polygon_view|stem|b28d400bf474a248|d99f441aa2516bc0|cbda23d3f62f998f|475727969|Dependency/SAM2_plot_done.txt|t20542.8797763275s|s48b|48|file|local|vector|||124.91|ligne finale incomplète trouvée par readTableHeader dans 'C:/Users/david/Documents/Train_minimal/labels/train/Ermine (2).txt'. La class(x) est une chaîne multiple ('cimg', 'imager_array', ...) ; le résultat ne sera plus un objet S4. Ignoring unknown parameters: `fill`. ligne finale incomplète trouvée par readTableHeader dans 'C:/Users/david/Documents/Train_minimal/labels/train/Ermine (22).txt'. La class(x) est une chaîne multiple ('cimg', 'imager_array', ...) ; le résultat ne sera plus un objet S4. Ignoring unknown parameters: `fill`. ligne finale incomplète trouvée par readTableHeader dans 'C:/Users/david/Documents/Train_minimal/labels/train/Ermine (23).txt'. La class(x) est une chaîne multiple ('cimg', 'imager_array', ...) ; le résultat ne sera plus un objet S4. Ignoring unknown parameters: `fill`. ligne finale incomplète trouvée par readTableHeader dans 'C:/Users/david/Documents/Train_minimal/labels/train/Ermine (24).txt'. La class(x) est une chaîne multiple ('cimg', 'imager_array', ...) ; le résultat ne sera plus un objet S4. Ignoring unknown parameters: `fill`. ligne finale incomplète trouvée par readTableHeader dans 'C:/Users/david/Documents/Train_minimal/labels/train/Ermine (25).txt'. La class(x) est une chaîne multiple ('cimg', 'imager_array', ...) ; le résultat ne sera plus un objet S4. Ignoring unknown parameters: `fill`. ligne finale incomplète trouvée par readTableHeader dans 'C:/Users/david/Documents/Train_minimal/labels/train/Ermine (26).txt'. La class(x) est une chaîne multiple ('cimg', 'imager_array', ...) ; le résultat ne sera plus un objet S4. Ignoring unknown parameters: `fill`. ligne finale incomplète trouvée par readTableHeader dans 'C:/Users/david/Documents/Train_minimal/labels/train/Ermine (27).txt'. La class(x) est une chaîne multiple ('cimg', 'imager_array', ...) ; le résultat ne sera plus un objet S4. Ignoring unknown parameters: `fill`. ligne finale incomplète trouvée par readTableHeader dans 'C:/Users/david/Documents/Train_minimal/labels/train/Ermine (28).txt'. La class(x) est une chaî|
+Remove_black_bands|stem|442a8be0c8317547|9e68a2753da56a8b|8ed6fb7dae70658e|1256371412|Dependency/Black_bands.txt|t20542.8798566553s|s27b|27|file|local|vector|||6.88||
+Clear_augmentation|stem|e2d07ef581447d30|133dac25fecbd719|bee31b0b839e225b|1701787301|Dependency/Cleaned_augmentation.txt|t20542.8798606229s|s49b|49|file|local|vector|||0.33||
+Train_to_test_transfer|stem|f7448f0736666e0a|e2783b74b7b8f76f|dfcebcb6da485db3|485735934|Dependency/Test_split.txt|t20542.8799057173s|s48b|48|file|local|vector|||3.88||
+Train_to_val_transfer|stem|e4268423776aa6c7|0bef4b460d24d396|36921e567e4810f5|253367248|Dependency/Val_split.txt|t20542.8799152944s|s54b|54|file|local|vector|||0.8||
+Top_dataset|stem|be932359467cbf09|ecc0067bb1466f73|3fec483424511108|317378818|Dependency/Top_dataset.txt|t20542.8799203776s|s61b|61|file|local|vector|||0.41||
+Segmented_augmentation|stem|b9d9e687bf12fc56|d6f00e918f16dfae|f3c11b2f33075c67|-1178120686|Dependency/Seg_aug.txt|t20542.8800655208s|s58b|58|file|local|vector|||12.51|'C:\Users\david\Documents\Train_minimal\images\train' existe déjà. 'C:\Users\david\Documents\Train_minimal\labels\train' existe déjà|
+Flip_augmentation|stem|e142b51e5395ecdc|f4720376369809d9|1813dcf77eb0d325|-772177987|Dependency/Mir_aug.txt|t20542.8801559953s|s55b|55|file|local|vector|||7.79|'C:\Users\david\Documents\Train_minimal\images\train' existe déjà. 'C:\Users\david\Documents\Train_minimal\labels\train' existe déjà|
+Filter_augmentation|stem|134abe4546eab132|a4c176fa47beffe4|dc75e722307c54e2|1365139878|Dependency/Fil_aug.txt|t20542.880244517s|s57b|57|file|local|vector|||7.62|'C:\Users\david\Documents\Train_minimal\images\train' existe déjà. 'C:\Users\david\Documents\Train_minimal\labels\train' existe déjà|
+Blur_augmentation|stem|5f329a72f646edff|246dd43961a42ecb|e6d21c7202c81412|-1490367913|Dependency/Blur_aug.txt|t20542.8803323298s|s57b|57|file|local|vector|||7.56||
+Add_background_imgs|stem|cb248e8fd8bcc9bf|096dd493eb1658b9|c618d0c1ace98141|-1806582447|Dependency/background.txt|t20542.8804279453s|s53b|53|file|local|vector|||8.23||
+Train_YOLO_model|stem|a7fbe076d835aa57|4a2c341f3932aa8d|b1b8ae2cf99c8fdc|-710241440|Dependency/Model_training.txt|t20542.8811525588s|s48b|48|file|local|vector|||62.57||
+Rename_if_long|stem|9899bd48138a4d93|fc5469b6aa820b81|b1b8ae2cf99c8fdc|688737277|Dependency/Rename_for_tar.txt|t20542.8811588648s|s46b|46|file|local|vector|||0.51||
+Test_YOLO_model|stem|825c6efcd8e9afb9|97739ab56513fb31|a653e88e533b7474|-367162319|Dependency/Model_test.txt|t20542.881394242s|s47b|47|file|local|vector|||20.31||
+Create_tar_file|stem|3251b72532c823a5|cbda753267b686f3|d422a24d16990123|190148321|Dependency/tar_file.txt|t20542.8813947463s|s41b|41|file|local|vector|||0.02||

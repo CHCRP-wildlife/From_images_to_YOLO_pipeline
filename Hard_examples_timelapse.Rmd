@@ -1,0 +1,98 @@
+---
+title: "Hard_example_timelapse"
+output: html_document
+date: "2025-08-05"
+---
+
+```{r}
+library(dplyr)
+library(ggplot2)
+#File containing YOLO and trait measurment output
+
+
+file <- read.csv("~/GitHub/Doctorat/Boitier-Camera/Analyses/episode_data_all_pictures/bylot_2025_all_pic_episode_data.csv")
+
+#Set the proper roofolder
+file$Rootfolder <- dirname(dirname(file$SourceFile)) %>%
+  #Sometimes you need to change the head directory
+  gsub("E:/", "F:/")
+
+file$RelativePath <- sapply(
+  strsplit(file$SourceFile, "/"),
+  function(x) paste(tail(x, 2), collapse = "/")
+)
+
+
+file$file <- paste0(file$photo_id, ".JPG")
+
+#Change Blarina for Northern short-tailed shrew
+
+file[which(file$class == "Blarina"), "class"] <- "Northern short-tailed shrew"
+file[which(file$class_ep == "Blarina"), "class_ep"] <- "Northern short-tailed shrew"
+
+
+#Keep only the columns we need
+file_sub <- file %>% select(c("DateTimeOriginal", 
+"class", "confidence", "area", "mean_intensity", "tail_length", "body_length", "n_ind", "n_pic", "mean_intensity_g", "area_g", "tail_length_g", "body_length_g", 
+"Rootfolder", "RelativePath", "file"))
+
+#Rename trait so that trait basic name represents the episode traits and trait_un the given picture measurments
+
+file_sub$tail_length_un <- file_sub$tail_length
+file_sub$tail_length <- file_sub$tail_length_g
+file_sub$area_un <- file_sub$area
+file_sub$area <- file_sub$area_g
+file_sub$mean_intensity_un <- file_sub$mean_intensity
+file_sub$mean_intensity <- file_sub$mean_intensity_g
+
+file_sub$body_lengt_un <- file_sub$body_length
+file_sub$body_length <- file_sub$body_length_g
+
+file_sub <- file_sub %>% select(!mean_intensity_g) %>% select(!tail_length_g) %>%
+  select(!area_g) %>% select(!body_length_g)
+
+#Add timelapse columns to the dataset
+
+tl_df <- data.frame(nice = "false", coat = NA,molting = "false",sex = NA,empty = "false",review = "false",comment = "", snow = "false" , opend_dam = "false", nest = "false", derived_id= "false")
+
+
+
+file_tl <- cbind(file_sub, tl_df)
+
+colnames(file_tl) <- c("DateTime", "class_model", "confidence", "max_area", "mean_intensity_avg", 
+"tail_length", "body_length", "count", "n_pic", "RootFolder", 
+"RelativePath", "File", "tail_length_un", "area_un", "mean_intensity_un", 
+"body_length_un", "nice", "coat", "molting", "sex", "empty", "review", 
+"comment", "snow", "open_dam", "nest", "derived_id")
+
+
+
+# 
+# man_momo2$max_area <- round(man_momo2$max_area)
+# 
+# man_momo2[which(is.na(man_momo2$max_area)), "max_area"] <- ""
+# 
+# man_momo2$mean_intensity_avg <- round(man_momo2$mean_intensity_avg*100)
+# man_momo2[which(is.na(man_momo2$mean_intensity_avg)), "mean_intensity_avg"] <- ""
+
+library(data.table)
+##Remove duplicates, aka pictures with > 1 detection
+# Convert your data.frame to a data.table
+setDT(file_tl)
+
+result <- file_tl[, .SD[which.min(rowSums(is.na(.SD)))], by = File]
+
+# View the result
+print(result)
+
+#Decimals dont really work. Round everything.
+result[, c("tail_length", "tail_length_un", "body_length", "body_length_un", "max_area", "area_un")] <- round(result[, c("tail_length", "tail_length_un", "body_length", "body_length_un", "max_area", "area_un")], 0)
+
+result[, c("mean_intensity_avg", "mean_intensity_un", "confidence")] <- round(result[, c("mean_intensity_avg", "mean_intensity_un", "confidence")]*100, 0)
+write.csv(result, "~/GitHub/Doctorat/Boitier-Camera/Analyses/Bylot_2025_adjusted_Timelapse_ddb.csv", row.names = F, na = "")
+
+
+
+
+```
+
