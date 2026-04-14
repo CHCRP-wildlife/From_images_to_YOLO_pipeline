@@ -73,11 +73,7 @@ Before running the pipeline, make sure you have:
 
 ---
 
-## Minimal example
-
-A minimal example to start the pipeline is available here:
-
-[Minimal_set.zip](Minimal_set.zip)
+## Initial database
 
 You will need:
 
@@ -95,6 +91,10 @@ You will need:
 A helper script to build the folder structure as well as the `class_map.csv` and `class_key.csv` files is available here:
 
 [Create_initial_database.R](Create_initial_database.R)
+
+A minimal example to start the pipeline is available here:
+
+[Minimal_set.zip](Minimal_set.zip)
 
 ---
 
