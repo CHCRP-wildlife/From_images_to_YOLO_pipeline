@@ -22,22 +22,6 @@ train_env <- "yolov11train"
 #Hence, the path to your training environment could be
 train_env_path <- paste0("C:/Users/",username,"/venvs/",train_env)
 
-#How would you like to name the environement in which object detection libraries will be stored?
-det_env <- "megadetector"
-
-megadet_env <- paste0("C:/Users/",username,"/venvs/",det_env)
-
-
-#How would you like to name the environement in which image segmentation libraries will be stored?
-seg_env <- "SAM"
-
-SAM_env <- paste0("C:/Users/",username,"/venvs/",seg_env)
-
-
-#Hence, the path to your training environment could be
-label_env_path <- paste0("C:/Users/",username,"/venvs/Label")
-
-
 #There's an R file containing many useful custom functions, 
 #it should be in the same folder as the current file
 
