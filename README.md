@@ -1,4 +1,4 @@
-![image](https://https://github.com/DavidBolduc/From_images_to_YOLO_pipeline/banner/Git_graphics.jpg)
+![image](https://github.com/DavidBolduc/From_images_to_YOLO_pipeline/banner/Git_graphics.png)
 <!-- Improved compatibility of back to top link: See: https://github.com/othneildrew/Best-README-Template/pull/73 -->
 <a id="readme-top"></a>
 <!--
