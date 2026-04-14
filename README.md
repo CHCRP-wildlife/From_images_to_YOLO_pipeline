@@ -37,15 +37,21 @@ To use the R-based pipeline, you must first build a dataset indicating which cla
 ### Prerequisites
 
 There's a few things you need prior to running this pipeline
-1- A graphical processing unit (GPU). That's computer hardware, and it makes AI-related calculation many times faster.
-2- Your GPU associated driver [https://www.nvidia.com/en-us/drivers/]
-3- Git [https://git-scm.com/install/]
-4- VS code, if you want to work with Python [https://code.visualstudio.com/download]
-5 - R and R studio, which is where everything happens [https://cran.r-project.org/bin/windows/base/][https://posit.co/download/rstudio-desktop/]
+1. A graphical processing unit (GPU). That's computer hardware, and it makes AI-related calculation many times faster.
+2. Your GPU associated driver [https://www.nvidia.com/en-us/drivers/]
+3. Git [https://git-scm.com/install/]
+4. VS code, if you want to work with Python [https://code.visualstudio.com/download]
+5. R and R studio, which is where everything happens [https://cran.r-project.org/bin/windows/base/][https://posit.co/download/rstudio-desktop/]
 
 
 <!-- USAGE EXAMPLES -->
 ## Usage
+
+You can find here a minimal example of what is required to start the R pipeline [https://github.com/DavidBolduc/From_images_to_YOLO_pipeline/Minimal_set.zip]. 
+You need :
+1. A .csv file (class_map.csv) with file path, class, and number of objects.
+2. A .csv file (class_key.csv) with class names and their corresponding ID (a number >=0)
+3. A folder containing all your pictures. Here's a helper script to build the folder and the class_map and class_key files [https://github.com/DavidBolduc/From_images_to_YOLO_pipeline/Create_initial_database.R]. 
 
 Use this space to show useful examples of how a project can be used. Additional screenshots, code examples and demos work well in this space. You may also link to more resources.
 

@@ -4,7 +4,7 @@ library(dplyr)
 new_folder = "C:/Users/david/Documents/Minimal_set"
 dir.create(new_folder)
 
-#Exemple de fichier .csv, where is image information
+#.csv file where image information is 
 annotations <- read.csv("~/GitHub/Doctorat/Boitier-Camera/Etiquetage_manuel/Progression/Annotations_small_mammal_2025.csv")
 
 #Remove videos and keep only JPG files
