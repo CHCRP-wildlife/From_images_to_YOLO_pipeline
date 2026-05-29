@@ -22,6 +22,7 @@ There are many ways to process wildlife images and train YOLO models. This repos
 
 The workflow speeds up dataset preparation by relying on:
 
+- **Timelapse** to rapidly annotate images
 - **MegaDetector** to detect animals
 - **SAM2** to segment detected objects
 - a common feature of many wildlife image datasets: **there is often only one class per picture**
@@ -38,6 +39,7 @@ To use this R-based pipeline, you first need a dataset indicating:
 - how many instances of that class are present
 
 This can be done easily with [Timelapse](https://timelapse.ucalgary.ca/), which I strongly recommend.
+I also encourage you to use [StreamDeck](https://www.elgato.com/ca/en/s/stream-deck-mobile) on your phone, which you can link to the Quickpaste menu of Timelapse. It turns your phone in a handheld controller with 15 icons, each one triggering a different actions (next picture, assign class X, etc.) and makes annotating ~ 2x faster. 
 
 If you use another software or app, that is also fine. As long as you have a `.csv` file indicating:
 
