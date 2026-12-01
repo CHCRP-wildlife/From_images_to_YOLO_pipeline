@@ -1,0 +1,4 @@
+# mac/linux: 
+RETICULATE_PYTHON=".venv/bin/python"
+# windows: 
+# RETICULATE_PYTHON=".venv/Scripts/python.exe"
